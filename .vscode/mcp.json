@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"spotify-mcp": {
+			"type": "stdio",
+			"command": "/home/dakane/.local/bin/uv",
+			"cwd": "${workspaceFolder}",
+			"args": [
+				"run",
+				"servers/server.py"
+			]
+		}
+	}
+}
